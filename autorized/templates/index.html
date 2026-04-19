@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="card">
+    <h1>FastAPI</h1>
+
+    {% if user %}
+    <p class="subtitle">Ви увійшли як <strong>{{ user.username }}</strong>.</p>
+    <div class="actions">
+        <a class="button" href="/logout">Вийти</a>
+    </div>
+    {% else %}
+    <p class="subtitle">Сторінки реєстрації та авторизації.</p>
+    <div class="actions">
+        <a class="button" href="/register">Реєстрація</a>
+        <a class="button secondary" href="/login">Авторизація</a>
+    </div>
+    {% endif %}
+</section>
+{% endblock %}
